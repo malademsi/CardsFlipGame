@@ -41,3 +41,29 @@ packages/react-devtools-fusebox/dist
 packages/react-devtools-inline/dist
 packages/react-devtools-shell/dist
 packages/react-devtools-timeline/dist
+
+# Fichiers locaux sensibles et rapports de travail
+.env
+.env.*
+!.env.example
+!.env.*.example
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+HISTORY_REBUILD.txt
+
+# Poids et fichiers de modèles d’intelligence artificielle
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.gguf
+*.tflite
+*.h5
+*.keras
+*.model
