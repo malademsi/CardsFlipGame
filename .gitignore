@@ -67,3 +67,11 @@ HISTORY_REBUILD.txt
 *.h5
 *.keras
 *.model
+*.bin
+*.ggml
+*.weights
+*.params
+*.pkl
+*.pickle
+*.joblib
+.cache/huggingface/
